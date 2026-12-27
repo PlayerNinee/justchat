@@ -1,0 +1,7 @@
+{
+  "message.justchat.chat.creative.on_lobby.enabled": "Сообщения в лобби Креатив+: Включены",
+  "message.justchat.chat.creative.on_lobby.disabled": "Сообщения в лобби Креатив+: Отключены",
+  "message.justchat.chat.donaters.shortcut.changed": "Сокращение для донат-чата изменено",
+  "message.justchat.chat.donaters.shortcut.removed": "Сокращение для донат-чата удалено",
+  "message.justchat.fail.config_update": "Не удалось перезаписать файл конфигурации"
+}

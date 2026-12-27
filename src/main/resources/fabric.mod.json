@@ -1,0 +1,30 @@
+{
+	"schemaVersion": 1,
+	"id": "justchat",
+	"version": "${version}",
+	"name": "JustChat",
+	"description": "Мод, добавляющий небольшие мелочи к чату JustMC",
+	"authors": [
+		"Player009"
+	],
+	"contact": {
+		"sources": "https://github.com/PlayerNinee/justchat"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/justchat/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.playernine.justchat.JustChat"
+		]
+	},
+	"mixins": [
+		"justchat.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.19.5",
+		"minecraft": "~26.2",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
